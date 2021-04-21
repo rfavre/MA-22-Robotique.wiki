@@ -32,4 +32,4 @@ Attention les yeux ;-) . N'hésitez pas à diminuer la luminosité
 
 ## Video
 
-//ToDo
+[![ MA22 Robotique MBot Exercice Base 01 03](https://i9.ytimg.com/vi/syC9l40EJGM/mq1.jpg?sqp=CPCwgIQG&rs=AOn4CLCs7SSLh-5frGEB9EoYDX3h7iMHGQ&retry=4)](https://youtu.be/syC9l40EJGM " MA22 Robotique MBot Exercice Base 01 01")
