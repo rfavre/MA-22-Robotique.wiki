@@ -24,7 +24,7 @@ Dans cet exercice, nous serons amenés à utiliser les blocs suivants:
 
 ## Consigne
 
-Créer un programme qui fait clignoter en rouge les 2 LED du robot en alternance. Chaque alternance dure 1/4 de seconde.
+Créer un programme qui fait clignoter en violet les 2 LED du robot en alternance. Chaque alternance dure 1/4 de seconde.
 
 ### Remarque
 
