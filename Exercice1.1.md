@@ -14,11 +14,11 @@
 
 Dans cet exercice, nous serons amenés à utilisier les blocs suivants:
 
-![blocRepeterToujours](../img/blocStartModeDirect.PNG)
+![blocRepeterToujours](blocStartModeDirect.PNG)
 
-![blocAllumerLedCouleurTemps](../img/blocLedsBotCouleurTemps.PNG)
+![blocAllumerLedCouleurTemps](blocLedsBotCouleurTemps.PNG)
 
-![blocRepeterToujours](../img/blocRepeterToujours.PNG)
+![blocRepeterToujours](blocRepeterToujours.PNG)
 
 ## Consigne
 
