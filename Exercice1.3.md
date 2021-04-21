@@ -3,7 +3,7 @@
 ## buts
 
 * Utiliser un nouveau bloc pour allumer les LED du Robot
-* Utiliser la boucle for (répeter N fois)
+* Utiliser le bloc "attendre"
   
 ## Prérequis
 
