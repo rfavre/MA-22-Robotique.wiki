@@ -2,7 +2,7 @@
 
 ## buts
 
-* S'appoprier l'environnemnt de développement et le robot
+* S'approprier l'environnement de développement et le robot
 * Apprendre à manipuler les 2 LED du robot Mbot
   
 ## Prérequis
@@ -16,7 +16,7 @@ Dans cet exercice, nous serons amenés à utilisier les blocs suivants:
 
 ![blocRepeterToujours](../img/blocStartModeDirect.PNG)
 
-![blocAllumerLedCouleurTemps](../img/locLedsBotCouleurTemps.PNG)
+![blocAllumerLedCouleurTemps](../img/blocLedsBotCouleurTemps.PNG)
 
 ![blocRepeterToujours](../img/blocRepeterToujours.PNG)
 
