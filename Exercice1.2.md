@@ -36,6 +36,6 @@ Attention les yeux ;-) . N'hésitez pas à diminuer la luminosité
 
 ## Video
 
-<iframe width="1280" height="720" src="http://www.youtube.com/watch?v=OzBP-4nx3Ag" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; allowfullscreen></iframe>
+<iframe width="1280" height="720" src="https://www.youtube.com/embed/E5Jg4Wm9b7o" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
 
 [![MA22 Robotique Base Exercice 01 02](https://i9.ytimg.com/vi/OzBP-4nx3Ag/mq1.jpg?sqp=CJSlgIQG&rs=AOn4CLACn_HRNk0FRHRHK_G0U2bI5IkqRA)](http://www.youtube.com/watch?v=OzBP-4nx3Ag "MA22 Robotique Base Exercice 01 02")
