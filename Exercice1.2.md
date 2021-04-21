@@ -18,7 +18,7 @@ Dans cet exercice, nous serons amenés à utiliser les blocs suivants:
 
 ![blocLedsBotCouleurTemps](img/blocLedsBotCouleurTemps.PNG)
 
-![blocRepeterNfois](img/blocRepeterNfois.PNG)
+![blocRepeterNfois](img/blocRepeterNFois.PNG)
 
 ## Consigne
 
