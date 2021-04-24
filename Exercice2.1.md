@@ -18,11 +18,11 @@ Dans cet exercice, nous serons amenés à utiliser les blocs suivants:
 
 ![blocStartModeDirect](img/blocStartModeDirect.PNG)
 
+![blocAppuiBoutonBot](img/blocAppuiBoutonBot.PNG)
+
 ![blocLedsLedsBotRGB](img/blocLedsLedsBotRGB.PNG)
 
-![blocRepeterToujours](img/blocRepeterToujours.PNG)
-
-![blocAttendre](img/blocAttendre.PNG)
+![blocRepeterToujours](img/blocRepeterToujours.PNG) ![blocSiSinon](img/blocSiSinon.PNG)
 
 ## Consigne
 
@@ -33,10 +33,10 @@ Créer un programme qui:
 
 Ce programme doit être fonctionnel lorsque vous cliquez sur l'icône
 
-![IconeDrapeauVert](img/IconeDrapeauVert.PNG) 
+![IconeDrapeauVert](img/IconeDrapeauVert.PNG)
 
 ## Video
 
-//ToDO
+//ToDo
 
 [Vidéo Youtube: MA22 Robotique MBot Exercice Base 02 01]()
