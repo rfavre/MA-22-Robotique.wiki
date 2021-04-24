@@ -4,9 +4,7 @@
 
 Découvrir et utiliser les composants et éléments suivants:
 
-* Les variables
-* Les opérateurs arithmétiques
-* Les opérateurs logiques
+* l'événément "touche de clavier"
   
 ## Prérequis
 
@@ -15,9 +13,9 @@ Découvrir et utiliser les composants et éléments suivants:
   
 ## Blocs utilisés
 
-Dans cet exercice, nous serons amenés à utiliser, en plus des blocs déjà utilisés jusqu'ici, les nouveaux blocs suivants:
+Dans cet exercice, nous serons amenés à utiliser, en plus des blocs déjà utilisés jusqu'ici, les nouveau bloc suivant:
 
-![blocsOperateursArithm](img/blocsOperateursArithm.PNG) ![blocsOpComp](img/blocsOpComp.PNG) ![blocsVariable.PNG](img/blocsVariable.PNG)
+![blocToucheClavier](img/blocToucheClavier.PNG)
 
 ## Consigne
 
@@ -28,7 +26,7 @@ Créer un programme qui allume les 2 leds en fonction d'une touche appuyée au c
 * b: bleu
 * n: éteint (noir)
 
-La luminosité peu varier de 10% à 50% par pas de 10%. Pour faire varier la luminosité les 2 touches suivantes effectuent:
+La luminosité des LED peu varier de 10% à 50% par pas de 10%. Pour faire varier la luminosité les 2 touches suivantes effectuent:
 
 * flèche "haut": augmente la luminosité
 * flèche "bas": diminue la luminosité  
