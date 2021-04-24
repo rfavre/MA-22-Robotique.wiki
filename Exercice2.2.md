@@ -1,4 +1,4 @@
-# Exercice 1.1
+# Exercice 2.2
 
 ## buts
 Découvrir et utiliser les composants et éléments suivants:
@@ -22,7 +22,7 @@ Dans cet exercice, nous serons amenés à utiliser les blocs suivants:
 
 ![blocLedsLedsBotRGB](img/blocLedsLedsBotRGB.PNG)
 
-![blocRepeterNfois](img/blocRepeterNfois.PNG)
+![blocRepeterNfois](img/blocRepeterNFois.PNG)
 
 ![blocAttendre](img/blocAttendre.PNG)
 

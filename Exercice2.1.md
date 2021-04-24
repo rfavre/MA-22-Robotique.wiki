@@ -1,4 +1,4 @@
-# Exercice 1.1
+# Exercice 2.1
 
 ## buts
 
