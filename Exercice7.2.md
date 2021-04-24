@@ -18,4 +18,3 @@ Dans cet exercice, nous serons amenés à utiliser, en plus des blocs déjà uti
 ## Consigne
 
 Créer un programme qui réponde à la même consigne que l'exercice précédent (7.1) mais en utilisant le bloc mentionné ci-dessous ainsi qu'une (ou plusieurs) variable(s).
-
