@@ -24,7 +24,6 @@ Dans cet exercice, nous serons amenés à utiliser, en plus des blocs déjà uti
 
 ![blocActionsRoues.PNG](img/blocActionsRoues.PNG)
 
-
 ![blocRouesGDIndep.PNG](img/blocRouesGDIndep.PNG)
 
 ![blocStopperMouvement.PNG](img/blocStopperMouvement.PNG)
@@ -41,6 +40,7 @@ Au démarrage du programme, le robot:
 4. Tourne a gauche à une puissance de 50% pendant 1.5
 5. Recule a une puissance de 50% pendant 2 secondes
 6. Tourne pendant 1.5 secondes dans le sens horaire (en reculant)
+7. Le robot s'arrête
 
 ## Video
 

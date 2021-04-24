@@ -36,7 +36,7 @@ Pour cela:
 * Affectez la valeur mesurée par le capteur à la variable.
   * Un arrondi préalable de la valeur mesurée offrira un meilleur confort de lecture de la distance mesurée
 
-Une fois le programme lancé, vous devriez pourvoir observer l'affichage de la variable dans la fênêtre en haut à gauche de l'IDE. 
+Une fois le programme lancé, vous devriez pourvoir observer l'affichage de la variable dans la fênêtre en haut à gauche de l'IDE.
 L'affichage étant un peu petit, il vous est possible d'agrandir cette zone en cliquant sur l'icône.
 
 ![iconeAgrandir](img/iconeAgrandir.PNG)
