@@ -4,9 +4,9 @@
 
 Découvrir et utiliser les composants et éléments suivants:
 
+* Le capteur ultra-son
 * Les variables
-* Les opérateurs arithmétiques
-* Les opérateurs logiques
+* Un premier opérateur (arrondir)
   
 ## Prérequis
 
@@ -15,22 +15,28 @@ Découvrir et utiliser les composants et éléments suivants:
   
 ## Blocs utilisés
 
-Dans cet exercice, nous serons amenés à utiliser, en plus des blocs déjà utilisés jusqu'ici, les nouveaux blocs suivants:
+Dans cet exercice, nous serons amenés à utiliser, en plus des blocs déjà utilisés jusqu'ici, les nouveaux blocs suivants liés aux variables:
 
-![blocsOperateursArithm](img/blocsOperateursArithm.PNG) ![blocsOpComp](img/blocsOpComp.PNG) ![blocsVariable.PNG](img/blocsVariable.PNG)
+![blocsVariable](img/blocsVariable.PNG)
+
+![blocMesureUltrason](img/blocMesureUltrason.PNG)
+
+![blocArrondir](img/blocArrondir.PNG)
 
 ## Consigne
 
-Créer un programme qui allume les 2 leds en fonction d'une touche appuyée au clavier selon la liste ci-dessous:
+Créer un programme permettant de déterminer la plage de distance mesurable (distance minimum et maximum) avec le capteur ultra-son
 
-* r: rouge
-* v: vert
-* b: bleu
-* n: éteint (noir)
+Pour cela:
 
-La luminosité peu varier de 10% à 50% par pas de 10%. Pour faire varier la luminosité les 2 touches suivantes effectuent:
+* Connectez le robot en mode "direct": cela permettra de directement afficher les valeurs mesurées par le capteur)
+* Créez une variable (le nom de la variable doit être parlant)
+  * La variable sera initialée à 0 en début de programme
+* Utilisez le bloc permettant la mesure du capteur ultra-son.
+* Affectez la valeur mesurée par le capteur à la variable.
+  * Un arrondi préalable de la valeur mesurée offrira un meilleur confort de lecture de la distance mesurée
 
-* flèche "haut": augmente la luminosité
-* flèche "bas": diminue la luminosité  
+Une fois le programme lancé, vous devriez pourvoir observer l'affichage de la variable dans la fênêtre en haut à gauche de l'IDE. 
+L'affichage étant un peu petit, il vous est possible d'agrandir cette zone en cliquant sur l'icône.
 
-Au démarrage du programme, la couleur des LED est rouge avec une luminosité de 30%.
+![iconeAgrandir](img/iconeAgrandir.PNG)
