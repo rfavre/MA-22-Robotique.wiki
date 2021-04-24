@@ -2,7 +2,7 @@
 
 ## Buts
 
-Utiliser ploter le robot à l'aide de la télécommande 
+Piloter le robot à l'aide de la télécommande
   
 ## Prérequis
 
