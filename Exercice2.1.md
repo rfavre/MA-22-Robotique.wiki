@@ -1,6 +1,7 @@
 # Exercice 1.1
 
 ## buts
+
 Découvrir et utiliser les composants et éléments suivants:
 
 * Bloc (condition)
@@ -33,10 +34,10 @@ Créer un programme qui:
 
 Ce programme doit être fonctionnel lorsque vous cliquez sur l'icône
 
-![IconeDrapeauVert](img/IconeDrapeauVert.PNG)
+![IconeDrapeau](img/IconeDrapeau.PNG)
 
 ## Video
 
 //ToDo
 
-[Vidéo Youtube: MA22 Robotique MBot Exercice Base 02 01]()
+[Vidéo Youtube: MA22 Robotique MBot Exercice Base 02 01](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
