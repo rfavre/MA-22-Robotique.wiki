@@ -1,11 +1,11 @@
 # Exercice 2.2
 
 ## buts
+
 Découvrir et utiliser les composants et éléments suivants:
 
 * Bloc (condition)
 * Bouton poussoir du Mbot
-* Connection du Robot en mode "direct"
   
 ## Prérequis
 
