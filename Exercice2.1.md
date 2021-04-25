@@ -35,9 +35,3 @@ Créer un programme qui:
 Ce programme doit être fonctionnel lorsque vous cliquez sur l'icône
 
 ![IconeDrapeau](img/IconeDrapeau.PNG)
-
-## Video
-
-//ToDo
-
-[Vidéo Youtube: MA22 Robotique MBot Exercice Base 02 01](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
