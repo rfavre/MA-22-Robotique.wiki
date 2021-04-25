@@ -44,4 +44,4 @@ Au démarrage du programme, le robot:
 
 ## Video
 
-Lien Youtube
+[Vidéo Youtube: MA22 Robotique MBot Exercice Base 06 01](https://youtu.be/i5MaT7O3-Vc)
