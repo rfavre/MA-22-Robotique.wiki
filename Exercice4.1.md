@@ -32,3 +32,7 @@ La luminosité des LED peu varier de 10% à 50% par pas de 10%. Pour faire varie
 * flèche "bas": diminue la luminosité  
 
 Au démarrage du programme, la couleur des LED est rouge avec une luminosité de 30%.
+
+## Vidéo
+
+[Vidéo Youtube: MA22 Robotique MBot Exercice Base 04 01](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
