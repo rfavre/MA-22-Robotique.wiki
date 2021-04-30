@@ -31,7 +31,7 @@ Pour cela:
 
 * Connectez le robot en mode "direct": cela permettra de directement afficher les valeurs mesurées par le capteur)
 * Créez une variable (le nom de la variable doit être parlant)
-  * La variable sera initialée à 0 en début de programme
+  * La variable sera initialisée à 0 en début de programme
 * Utilisez le bloc permettant la mesure du capteur ultra-son.
 * Affectez la valeur mesurée par le capteur à la variable.
   * Un arrondi préalable de la valeur mesurée offrira un meilleur confort de lecture de la distance mesurée
