@@ -26,7 +26,7 @@ Créer un programme qui allume les 2 leds en fonction d'une touche appuyée au c
 * b: bleu
 * n: éteint (noir)
 
-La luminosité des LED peu varier de la valeur 10 à 50 par pas de 10. Pour faire varier la luminosité les 2 touches suivantes effectuent:
+La luminosité des LED peut varier de la valeur 10 à 50 par pas de 10. Pour faire varier la luminosité les 2 touches suivantes effectuent:
 
 * flèche "haut": augmente la luminosité
 * flèche "bas": diminue la luminosité  
