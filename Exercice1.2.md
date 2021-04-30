@@ -27,7 +27,7 @@ Créer un programme qui effectue 3 fois la séquence suivante:
 * Allume la LED gauche en vert durant 1/2 secondes
 * Eteint la LED gauche pendant 1 secondes.
 * Allume la LED droite en bleu pendant 1 seconde.
-* Eteint la LED droite en bleu pendant 1.5 secondes.
+* Eteint la LED droite pendant 1.5 secondes.
 * Recommence depuis le début.
 
 ### Remarque
