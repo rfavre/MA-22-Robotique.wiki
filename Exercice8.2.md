@@ -1,4 +1,4 @@
-# Exercice 8.1
+# Exercice 8.2
 
 ## Buts
 
@@ -22,16 +22,20 @@ Dans cet exercice, nous serons amenés à utiliser, en plus des blocs déjà uti
 Reprenez le programme de l'exercice 6.2 (Déplacement du robot à l'aide de la télécommande) et enrichissez-le avec l'affichage Led Matrix de la manière suivante:
 
 Si le robot est arrêté:
+
 ![matrixEyeCross](img/matrixEyeCross.PNG)
 
 Si le robot est avance:
+
 ![matrixEyeNormal](img/matrixEyeNormal.PNG)
 
 Si le robot est recule:
 ![matrixEyeBackward](img/matrixEyeBackward.PNG)
 
 Si le robot tourne ou pivote vers la gauche:
+
 ![matrixEyeLeft](img/matrixEyeLeft.PNG)
 
 Si le robot tourne ou pivote vers la droite:
+
 ![matrixEyeRight](img/matrixEyeRight.PNG)

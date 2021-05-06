@@ -1,4 +1,4 @@
-# Exercice 8.2
+# Exercice 8.1
 
 ## Buts
 
@@ -20,4 +20,4 @@ Dans cet exercice, nous serons amenés à utiliser, en plus des blocs déjà uti
 Créez un programme qui affiche les minutes et les secondes qui s'écoulent sur la "LED Matrix". Tout comme une horloge standard:
 
 * le nombre de secondes passe de 59 à 0 en incrémentant le nombre de minutes.
-* le nombre de mintes passe de 59 à 0 ( aucune incrémententatio nécessaire vu que le nombre d'heure n'est pas affiché.
+* le nombre de minutes passe de 59 à 0 ( aucune incrémententatio nécessaire vu que le nombre d'heure n'est pas affiché.
