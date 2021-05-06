@@ -30,6 +30,7 @@ Si le robot est avance:
 ![matrixEyeNormal](img/matrixEyeNormal.PNG)
 
 Si le robot est recule:
+
 ![matrixEyeBackward](img/matrixEyeBackward.PNG)
 
 Si le robot tourne ou pivote vers la gauche:
