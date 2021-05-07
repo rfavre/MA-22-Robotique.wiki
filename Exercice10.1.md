@@ -11,20 +11,14 @@ Découvrir et utiliser le Joystick
  
 ## Blocs utilisés
 
-Dans cet exercice, nous serons amenés à utiliser, en plus des blocs déjà utilisés jusqu'ici, les nouveaux blocs suivants:
+Dans cet exercice, nous serons amenés à utiliser, en plus des blocs déjà utilisés jusqu'ici, le nouveau bloc suivant:
 
-![blocMesurePot](img/blocMesurePot.PNG)
+![blocMesureJoystick](img/blocMesureJoystick.PNG)
 
-![bloc7Seg](img/bloc7Seg.PNG)
-
-Ces blocs peuvent être obtenus en utilisant l'extension "Plate-forme Maker".
+Ce bloc peut être obtenus en utilisant l'extension "Plate-forme Maker".
 
 ## Consigne
 
-Reprenez le programme réalisé dans l'exercice 9.1 et modifiez-le afin d'afficher sur le 7-segment les valeurs mesurées par le potentiomètre, mais arrondies à 5 près.
-Exemples:
+Créez un programme qui affiche, à l'aide de variables, les valeurs de position dans l'axe horizontal et dans l'axe vertical du Joystick.
 
-* Une valeur mesurée de 184 affichera la valeur 185
-* Une valeur mesurée de 291 affichera la valeur 290
-* Une valeur mesurée de 623 affichera la valeur 625
-* Une valeur mesurée de 372 affichera la valeur 370
+Une fois le programme fonctionnel, déterminez les valeurs minimums et maximums pour les 2 axes.
