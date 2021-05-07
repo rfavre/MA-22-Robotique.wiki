@@ -1,4 +1,4 @@
-# Exercice 9.1
+# Exercice 9.2
 
 ## Buts
 
