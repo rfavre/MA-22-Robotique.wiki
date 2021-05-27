@@ -1,8 +1,8 @@
-# Exercice 10.1
+# Exercice 10.2
 
 ## Buts
 
-Découvrir et utiliser le Joystick  
+Découvrir et utiliser le board "4 LED"  
 
 ## Prérequis
 
@@ -19,5 +19,6 @@ Ce bloc peut être obtenus en utilisant l'extension "Plate-forme Maker".
 
 ## Consigne
 
-Créez un programme qui affiche sur le board "4 Led" l'orientation donnée par le Joystick. Plus le joystick sera orienté vers une direction plus la luminosité de la Led correspondante sera élevée. 
+Créez un programme qui affiche sur le board "4 Led" l'orientation donnée par le Joystick. 
+Plus le joystick sera orienté vers une direction plus la luminosité de la Led correspondante sera élevée.
 La luminosité d'une LED est comprise entre 0 et 50.
