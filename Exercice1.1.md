@@ -1,6 +1,6 @@
 # Exercice 1.1
 
-## buts
+## Buts
 
 * S'approprier l'environnement de développement et le robot
 * Apprendre à manipuler les 2 LED du robot Mbot
@@ -28,6 +28,6 @@ Créer un programme qui allume les 2 LED du robot successivement en rouge, puis 
 
 Attention les yeux ;-) . N'hésitez pas à diminuer la luminosité.
 
-## Video
+## Vidéo
 
 [Vidéo Youtube: MA22 Robotique MBot Exercice Base 01 01](http://www.youtube.com/watch?v=0EWKyzuZXZA)

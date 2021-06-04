@@ -21,3 +21,5 @@ Créez un programme qui affiche les minutes et les secondes qui s'écoulent sur 
 
 * le nombre de secondes passe de 59 à 0 en incrémentant le nombre de minutes.
 * le nombre de minutes passe de 59 à 0 ( aucune incrémententatio nécessaire vu que le nombre d'heure n'est pas affiché.
+
+Ce programme est à réaliser en mode "téléverser"
